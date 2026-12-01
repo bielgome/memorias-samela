@@ -1,0 +1,1764 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Novos capítulos — Memórias de Samela &amp; Gabriel</title>
+  <meta name="description" content="As fotografias, os prints e os vídeos que ainda estão chegando ao álbum de Samela e Gabriel.">
+  <meta name="theme-color" content="#faf7f1">
+  <meta name="color-scheme" content="light">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Novos capítulos — Memórias de Samela &amp; Gabriel">
+  <meta property="og:description" content="Novas fotografias, prints e vídeos da nossa história.">
+  <meta property="og:locale" content="pt_BR">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%236c7257'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23faf7f1' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+
+  <script>document.documentElement.classList.add('js');</script>
+
+  <style>
+    /* ============================================================
+       01. BASE
+       ============================================================ */
+    :root {
+      --paper: #faf7f1;
+      --paper-2: #f2ede3;
+      --paper-3: #e9e3d5;
+      --olive-tint: #e9e6da;
+      --ink: #1d1c19;
+      --ink-2: #4d4a43;
+      --muted: #8b8579;
+      --olive: #6c7257;
+      --olive-deep: #4b5039;
+      --beige: #ded3bf;
+      --line: rgba(29, 28, 25, 0.14);
+      --line-soft: rgba(29, 28, 25, 0.08);
+      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
+      --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --wrap: 1180px;
+      --pad: clamp(1.25rem, 5vw, 4rem);
+      --header-h: 72px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 5.5rem;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: clamp(1rem, 0.96rem + 0.16vw, 1.06rem);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+    }
+
+    body.is-locked {
+      overflow: hidden;
+    }
+
+    img,
+    video {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+    }
+
+    ::selection {
+      background: var(--olive);
+      color: var(--paper);
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--olive);
+      outline-offset: 4px;
+    }
+
+    .skip-link {
+      position: fixed;
+      top: 0.75rem;
+      left: 0.75rem;
+      z-index: 200;
+      padding: 0.7rem 1.1rem;
+      background: var(--ink);
+      color: var(--paper);
+      font-size: 0.8rem;
+      text-decoration: none;
+      transform: translateY(-160%);
+      transition: transform 0.25s ease;
+    }
+
+    .skip-link:focus {
+      transform: translateY(0);
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: var(--wrap);
+      margin-inline: auto;
+      padding-inline: var(--pad);
+    }
+
+    .section {
+      padding-block: clamp(3.5rem, 8vw, 7rem);
+    }
+
+    section[id] {
+      scroll-margin-top: 5rem;
+    }
+
+    /* ============================================================
+       02. TIPOGRAFIA E ELEMENTOS COMUNS
+       ============================================================ */
+    h1,
+    h2,
+    h3,
+    p,
+    figure,
+    blockquote {
+      margin-top: 0;
+    }
+
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      margin: 0 0 1.1rem;
+      font-family: var(--sans);
+      font-size: 0.68rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .eyebrow::before {
+      content: "";
+      flex: 0 0 auto;
+      width: 2.2rem;
+      height: 1px;
+      background: var(--olive);
+      opacity: 0.65;
+    }
+
+    .eyebrow .num {
+      color: var(--olive);
+      font-variant-numeric: tabular-nums;
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: var(--serif);
+      font-weight: 400;
+      letter-spacing: -0.022em;
+      text-wrap: balance;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.4rem, 6vw, 4.4rem);
+      line-height: 1.04;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(2rem, 4.2vw, 3.3rem);
+      line-height: 1.08;
+    }
+
+    h2 em,
+    h1 em {
+      font-style: italic;
+      color: var(--olive);
+    }
+
+    .lead {
+      max-width: 62ch;
+      margin: 1.4rem 0 0;
+      color: var(--ink-2);
+      font-size: clamp(1rem, 0.95rem + 0.25vw, 1.1rem);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.7rem;
+      padding: 0.92rem 1.5rem;
+      border: 1px solid var(--ink);
+      border-radius: 999px;
+      background: transparent;
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 0.79rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.35s ease, color 0.35s ease, border-color 0.35s ease;
+    }
+
+    .btn svg {
+      transition: transform 0.35s ease;
+    }
+
+    .btn:hover {
+      background: var(--ink);
+      color: var(--paper);
+    }
+
+    .btn:hover svg {
+      transform: translateX(3px);
+    }
+
+    .btn-quiet {
+      border-color: var(--line);
+      color: var(--ink-2);
+    }
+
+    .btn-quiet:hover {
+      background: var(--olive);
+      border-color: var(--olive);
+      color: var(--paper);
+    }
+
+    .caption {
+      margin: 0.7rem 0 0;
+      font-size: 0.74rem;
+      line-height: 1.55;
+      letter-spacing: 0.015em;
+      color: var(--muted);
+    }
+
+    /* ============================================================
+       03. PROGRESSO E CABEÇALHO
+       ============================================================ */
+    .progress {
+      position: fixed;
+      inset: 0 auto auto 0;
+      z-index: 90;
+      width: 100%;
+      height: 2px;
+      background: var(--olive);
+      transform: scaleX(0);
+      transform-origin: left center;
+      pointer-events: none;
+    }
+
+    .site-header {
+      position: fixed;
+      inset: 0 0 auto;
+      z-index: 50;
+      display: flex;
+      align-items: center;
+      height: var(--header-h);
+      border-bottom: 1px solid transparent;
+      transition: height 0.35s ease, background-color 0.35s ease, border-color 0.35s ease;
+    }
+
+    .site-header.is-scrolled {
+      height: 62px;
+      background: rgba(250, 247, 241, 0.86);
+      border-bottom-color: var(--line-soft);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      width: 100%;
+      max-width: var(--wrap);
+      margin-inline: auto;
+      padding-inline: var(--pad);
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.7rem;
+      color: var(--ink);
+      text-decoration: none;
+      line-height: 1;
+    }
+
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      width: 2.15rem;
+      height: 2.15rem;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      font-family: var(--serif);
+      font-size: 0.72rem;
+      letter-spacing: 0.02em;
+      transition: border-color 0.3s ease, color 0.3s ease;
+    }
+
+    .brand:hover .brand-mark {
+      border-color: var(--olive);
+      color: var(--olive-deep);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      font-size: 0.66rem;
+      font-weight: 500;
+      letter-spacing: 0.17em;
+      text-transform: uppercase;
+      color: var(--ink-2);
+    }
+
+    .brand-text span {
+      color: var(--olive);
+    }
+
+    .brand-sub {
+      font-size: 0.54rem;
+      letter-spacing: 0.16em;
+      color: var(--muted);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: clamp(0.9rem, 2.2vw, 1.9rem);
+    }
+
+    .nav a {
+      position: relative;
+      padding: 0.3rem 0;
+      color: var(--ink-2);
+      font-size: 0.76rem;
+      letter-spacing: 0.05em;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .nav a::after {
+      content: "";
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      height: 1px;
+      background: var(--olive);
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 0.35s ease;
+    }
+
+    .nav a:hover::after,
+    .nav a[aria-current="page"]::after {
+      transform: scaleX(1);
+    }
+
+    .nav a:hover,
+    .nav a[aria-current="page"] {
+      color: var(--ink);
+    }
+
+    .nav-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .nav-back svg {
+      transition: transform 0.3s ease;
+    }
+
+    .nav-back:hover svg {
+      transform: translateX(-3px);
+    }
+
+    /* ============================================================
+       04. ABERTURA DA PÁGINA
+       ============================================================ */
+    .page-hero {
+      padding: calc(var(--header-h) + clamp(3.5rem, 9vw, 6.5rem)) 0 clamp(1.5rem, 4vw, 3rem);
+      border-bottom: 1px solid var(--line-soft);
+    }
+
+    .page-hero .lead {
+      max-width: 56ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 2.2rem;
+    }
+
+    /* ============================================================
+       05. ABAS
+       ============================================================ */
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.25rem 1.4rem;
+      margin: 0 0 clamp(1.8rem, 3.5vw, 2.6rem);
+      padding: 0;
+      border-bottom: 1px solid var(--line);
+      list-style: none;
+    }
+
+    .tab {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 0.5rem;
+      margin-bottom: -1px;
+      padding: 0.75rem 0.1rem;
+      border: 0;
+      border-bottom: 1px solid transparent;
+      background: transparent;
+      color: var(--muted);
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .tab:hover {
+      color: var(--ink);
+    }
+
+    .tab[aria-selected="true"] {
+      color: var(--ink);
+      border-bottom-color: var(--olive);
+    }
+
+    .tab .count {
+      font-size: 0.6rem;
+      letter-spacing: 0.1em;
+      color: var(--olive);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .panel[hidden] {
+      display: none;
+    }
+
+    .panel-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.6rem 2rem;
+      margin-bottom: clamp(1.4rem, 3vw, 2rem);
+    }
+
+    .panel-note {
+      margin: 0;
+      max-width: 48ch;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    /* ============================================================
+       06. GALERIA
+       ============================================================ */
+    .gallery {
+      columns: 3;
+      column-gap: clamp(1rem, 2.2vw, 1.9rem);
+    }
+
+    .g-item {
+      display: block;
+      width: 100%;
+      margin: 0 0 clamp(1.6rem, 3.2vw, 2.6rem);
+      break-inside: avoid;
+    }
+
+    .g-btn {
+      position: relative;
+      display: block;
+      width: 100%;
+      padding: 0;
+      overflow: hidden;
+      border: 0;
+      background: var(--paper-3);
+      line-height: 0;
+      cursor: zoom-in;
+    }
+
+    .g-btn img {
+      width: 100%;
+      object-fit: cover;
+      border: 1px solid var(--line);
+      transition: transform 0.9s cubic-bezier(0.2, 0.6, 0.2, 1), filter 0.5s ease;
+    }
+
+    .g-btn:hover img {
+      transform: scale(1.025);
+      filter: brightness(0.97);
+    }
+
+    .g-btn::after {
+      content: "Ampliar";
+      position: absolute;
+      right: 0.75rem;
+      bottom: 0.75rem;
+      padding: 0.32rem 0.6rem;
+      background: rgba(250, 247, 241, 0.9);
+      color: var(--ink-2);
+      font-family: var(--sans);
+      font-size: 0.58rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      line-height: 1.4;
+      opacity: 0;
+      transform: translateY(4px);
+      transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+
+    .g-btn:hover::after,
+    .g-btn:focus-visible::after {
+      opacity: 1;
+      transform: none;
+    }
+
+    .g-cap {
+      display: flex;
+      align-items: baseline;
+      gap: 0.65rem;
+      margin: 0.7rem 0 0;
+      font-size: 0.76rem;
+      line-height: 1.5;
+      color: var(--ink-2);
+    }
+
+    .g-cap::before {
+      content: "";
+      flex: 0 0 auto;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--olive);
+      opacity: 0.55;
+      transform: translateY(-2px);
+    }
+
+    .g-cap .date {
+      display: block;
+      margin-top: 0.15rem;
+      font-size: 0.62rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    /* ============================================================
+       07. ESTADO VAZIO
+       ============================================================ */
+    .empty {
+      padding: clamp(2.2rem, 6vw, 4rem) clamp(1.2rem, 4vw, 3rem);
+      border: 1px dashed var(--line);
+      background: var(--paper-2);
+      text-align: center;
+    }
+
+    .empty-mark {
+      display: block;
+      margin: 0 0 0.9rem;
+      font-family: var(--serif);
+      font-size: 1.5rem;
+      font-style: italic;
+      color: var(--olive);
+    }
+
+    .empty-title {
+      margin: 0 0 0.5rem;
+      font-family: var(--serif);
+      font-size: clamp(1.3rem, 2.4vw, 1.7rem);
+      color: var(--ink);
+    }
+
+    .empty-text {
+      max-width: 52ch;
+      margin: 0 auto;
+      font-size: 0.86rem;
+      color: var(--ink-2);
+    }
+
+    .empty-path {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.35rem 0.7rem;
+      border: 1px solid var(--line);
+      background: var(--paper);
+      font-family: ui-monospace, "SFMono-Regular", Consolas, monospace;
+      font-size: 0.7rem;
+      color: var(--olive-deep);
+    }
+
+    /* ============================================================
+       08. VÍDEOS
+       ============================================================ */
+    .videos-section {
+      background: var(--paper-2);
+    }
+
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+      gap: clamp(1.4rem, 3vw, 2.4rem);
+    }
+
+    .video-card {
+      margin: 0;
+    }
+
+    .video-frame {
+      position: relative;
+      aspect-ratio: var(--ratio, 16 / 9);
+      background: #12110f;
+      border: 1px solid var(--line);
+      overflow: hidden;
+    }
+
+    .video-frame video {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      background: #12110f;
+    }
+
+    .video-title {
+      margin: 0.8rem 0 0;
+      font-size: 1.05rem;
+      line-height: 1.35;
+    }
+
+    .video-cap {
+      margin: 0.25rem 0 0;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .video-meta {
+      display: block;
+      margin-top: 0.35rem;
+      font-size: 0.6rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--olive);
+    }
+
+    /* ============================================================
+       09. COMO ADICIONAR
+       ============================================================ */
+    .how-to {
+      margin-top: clamp(2.5rem, 5vw, 4rem);
+      border-top: 1px solid var(--line);
+    }
+
+    .how-to summary {
+      padding: 1.1rem 0;
+      font-size: 0.7rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      cursor: pointer;
+      transition: color 0.25s ease;
+    }
+
+    .how-to summary:hover {
+      color: var(--ink);
+    }
+
+    .how-to-body {
+      padding-bottom: 1rem;
+      font-size: 0.84rem;
+      color: var(--ink-2);
+    }
+
+    .how-to-body p {
+      max-width: 74ch;
+    }
+
+    .how-to-body code {
+      padding: 0.1rem 0.3rem;
+      border: 1px solid var(--line-soft);
+      background: var(--paper);
+      font-family: ui-monospace, "SFMono-Regular", Consolas, monospace;
+      font-size: 0.76rem;
+      color: var(--olive-deep);
+    }
+
+    /* ============================================================
+       10. VISUALIZADOR DE IMAGEM
+       ============================================================ */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: grid;
+      grid-template-rows: auto minmax(0, 1fr) auto;
+      padding: clamp(1rem, 3vw, 2rem);
+      background: #12110f;
+      color: #f1ece2;
+      opacity: 0;
+      transition: opacity 0.22s ease;
+    }
+
+    .lightbox[hidden] {
+      display: none;
+    }
+
+    .lightbox.is-open {
+      opacity: 1;
+    }
+
+    .lb-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-bottom: 0.75rem;
+    }
+
+    .lb-count {
+      margin: 0;
+      font-size: 0.68rem;
+      letter-spacing: 0.18em;
+      color: rgba(241, 236, 226, 0.62);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .lb-close,
+    .lb-prev,
+    .lb-next {
+      display: grid;
+      place-items: center;
+      width: 2.8rem;
+      height: 2.8rem;
+      padding: 0;
+      border: 1px solid rgba(241, 236, 226, 0.28);
+      border-radius: 50%;
+      background: transparent;
+      color: #f1ece2;
+      cursor: pointer;
+      transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+    }
+
+    .lb-close:hover,
+    .lb-prev:hover,
+    .lb-next:hover {
+      background: #f1ece2;
+      border-color: #f1ece2;
+      color: var(--ink);
+    }
+
+    .lb-stage {
+      position: relative;
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr) auto;
+      align-items: center;
+      gap: clamp(0.5rem, 2vw, 1.4rem);
+      min-height: 0;
+    }
+
+    .lb-figure {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-width: 0;
+      height: 100%;
+      margin: 0;
+    }
+
+    .lb-img {
+      width: auto;
+      max-width: 100%;
+      height: auto;
+      max-height: calc(100svh - 220px);
+      object-fit: contain;
+      border: 1px solid rgba(241, 236, 226, 0.14);
+    }
+
+    .lb-caption {
+      max-width: 58ch;
+      margin: 0.9rem 0 0;
+      color: rgba(241, 236, 226, 0.72);
+      font-size: 0.78rem;
+      line-height: 1.55;
+      text-align: center;
+    }
+
+    .lb-caption .lb-date {
+      display: block;
+      margin-top: 0.2rem;
+      font-size: 0.62rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(241, 236, 226, 0.45);
+    }
+
+    .lb-hint {
+      margin: 0;
+      padding-top: 0.6rem;
+      font-size: 0.6rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      text-align: center;
+      color: rgba(241, 236, 226, 0.38);
+    }
+
+    /* ============================================================
+       11. RODAPÉ E VOLTAR AO TOPO
+       ============================================================ */
+    .site-footer {
+      padding-block: 2rem;
+      border-top: 1px solid var(--line);
+      background: var(--paper);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.8rem 2rem;
+      font-size: 0.64rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .footer-inner p {
+      margin: 0;
+    }
+
+    .footer-inner .footer-mark {
+      font-family: var(--serif);
+      font-size: 0.78rem;
+      letter-spacing: 0.1em;
+      text-transform: none;
+      color: var(--ink);
+    }
+
+    .footer-inner a {
+      text-decoration: none;
+      color: var(--ink-2);
+      border-bottom: 1px solid var(--line);
+      transition: color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .footer-inner a:hover {
+      color: var(--olive-deep);
+      border-color: var(--olive);
+    }
+
+    .to-top {
+      position: fixed;
+      right: clamp(1rem, 3vw, 2rem);
+      bottom: clamp(1rem, 3vw, 2rem);
+      z-index: 40;
+      display: grid;
+      place-items: center;
+      width: 2.9rem;
+      height: 2.9rem;
+      padding: 0;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      background: rgba(250, 247, 241, 0.9);
+      color: var(--ink-2);
+      cursor: pointer;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(8px);
+      transition: opacity 0.35s ease, transform 0.35s ease, visibility 0s linear 0.35s;
+      -webkit-backdrop-filter: blur(10px);
+      backdrop-filter: blur(10px);
+    }
+
+    .to-top.is-visible {
+      opacity: 1;
+      visibility: visible;
+      transform: none;
+      transition: opacity 0.35s ease, transform 0.35s ease, visibility 0s linear 0s;
+    }
+
+    .to-top:hover {
+      border-color: var(--olive);
+      color: var(--olive-deep);
+    }
+
+    /* ============================================================
+       12. ANIMAÇÕES DISCRETAS
+       ============================================================ */
+    .js .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition:
+        opacity 0.9s cubic-bezier(0.2, 0.6, 0.2, 1),
+        transform 0.9s cubic-bezier(0.2, 0.6, 0.2, 1);
+      transition-delay: var(--delay, 0ms);
+      will-change: opacity, transform;
+    }
+
+    .js .reveal.is-visible {
+      opacity: 1;
+      transform: none;
+      will-change: auto;
+    }
+
+    /* ============================================================
+       13. RESPONSIVIDADE
+       ============================================================ */
+    @media (max-width: 1024px) {
+      .gallery {
+        columns: 2;
+      }
+    }
+
+    @media (max-width: 860px) {
+      .nav a:not(.nav-back) {
+        display: none;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .gallery {
+        columns: 1;
+      }
+
+      .brand-text {
+        display: none;
+      }
+
+      .tabs {
+        gap: 0.15rem 1rem;
+      }
+
+      .tab {
+        font-size: 0.66rem;
+        letter-spacing: 0.1em;
+      }
+
+      .lb-stage {
+        grid-template-columns: 1fr;
+        grid-template-rows: minmax(0, 1fr) auto;
+        gap: 0.6rem;
+      }
+
+      .lb-img {
+        max-height: calc(100svh - 240px);
+      }
+
+      .lb-prev,
+      .lb-next {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+      }
+
+      .lb-prev {
+        left: 0;
+      }
+
+      .lb-next {
+        right: 0;
+      }
+
+      .lb-hint {
+        display: none;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .js .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+
+      .g-btn img,
+      .btn,
+      .btn svg {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Memórias de Samela e Gabriel — voltar ao álbum">
+        <span class="brand-mark" aria-hidden="true">S·G</span>
+        <span class="brand-text">
+          Samela <span>&amp;</span> Gabriel
+          <span class="brand-sub">Novos capítulos</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação desta página">
+        <a href="#fotografias">Fotografias</a>
+        <a href="#prints">Prints</a>
+        <a href="#videos">Vídeos</a>
+        <a class="nav-back" href="index.html">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true" focusable="false">
+            <path d="M19 12H5M11 18l-6-6 6-6"></path>
+          </svg>
+          Álbum
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ==========================================================
+         ABERTURA
+         ========================================================== -->
+    <section class="page-hero" id="inicio" aria-labelledby="page-title">
+      <div class="wrap">
+        <p class="eyebrow reveal"><span class="num">08</span> Continuação</p>
+        <h1 id="page-title" class="reveal">Os capítulos que ainda <em>estamos escrevendo.</em></h1>
+        <p class="lead reveal">
+          O álbum principal guarda as primeiras fotos. Esta página é o espaço das lembranças
+          que continuam chegando: as fotografias novas, os prints das nossas conversas e os
+          vídeos da nossa história.
+        </p>
+        <div class="hero-actions reveal">
+          <a class="btn" href="#videos">
+            Ver os vídeos
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true" focusable="false">
+              <path d="M5 12h14M13 6l6 6-6 6"></path>
+            </svg>
+          </a>
+          <a class="btn btn-quiet" href="index.html">Voltar ao álbum</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         FOTOGRAFIAS NOVAS
+         As imagens ficam em fotos/antes-da-separacao/ ou
+         fotos/depois-da-separacao/ e são declaradas no JavaScript.
+         ========================================================== -->
+    <section class="section" id="fotografias" aria-labelledby="fotos-title">
+      <div class="wrap">
+        <div class="panel-head reveal">
+          <div>
+            <p class="eyebrow"><span class="num">09</span> Fotografias</p>
+            <h2 id="fotos-title">Novas fotografias</h2>
+          </div>
+          <p class="panel-note">
+            Cada foto entra na categoria certa, de acordo com o momento em que foi tirada.
+          </p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Categorias de fotografias">
+          <button class="tab" type="button" role="tab" id="tab-fotos-antes" aria-controls="painel-fotos-antes" aria-selected="true" data-group="fotos" data-key="antes">
+            Antes da separação <span class="count" data-count="fotos-antes">0</span>
+          </button>
+          <button class="tab" type="button" role="tab" id="tab-fotos-depois" aria-controls="painel-fotos-depois" aria-selected="false" tabindex="-1" data-group="fotos" data-key="depois">
+            Depois da separação <span class="count" data-count="fotos-depois">0</span>
+          </button>
+        </div>
+
+        <div class="panel" role="tabpanel" id="painel-fotos-antes" aria-labelledby="tab-fotos-antes" tabindex="0" data-panel="fotos" data-key="antes">
+          <div class="gallery" data-gallery="antes" aria-label="Fotografias de antes da separação escolar"></div>
+          <div data-empty-for="antes" hidden></div>
+        </div>
+
+        <div class="panel" role="tabpanel" id="painel-fotos-depois" aria-labelledby="tab-fotos-depois" tabindex="0" data-panel="fotos" data-key="depois" hidden>
+          <div class="gallery" data-gallery="depois" aria-label="Fotografias de depois da separação escolar"></div>
+          <div data-empty-for="depois" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         PRINTS DE CONVERSA
+         As imagens ficam em fotos/conversas/.
+         ========================================================== -->
+    <section class="section" id="prints" aria-labelledby="prints-title">
+      <div class="wrap">
+        <div class="panel-head reveal">
+          <div>
+            <p class="eyebrow"><span class="num">10</span> Prints</p>
+            <h2 id="prints-title">Entre mensagens e lembranças</h2>
+          </div>
+          <p class="panel-note">
+            Conversas que ficaram salvas e que continuam fazendo sentido.
+          </p>
+        </div>
+
+        <div class="gallery" id="gallery-prints" aria-label="Prints de conversas"></div>
+
+        <div data-empty-for="prints" hidden></div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         VÍDEOS
+         Os vídeos ficam em videos/samela/, videos/gabriel/,
+         videos/zueira/ e videos/os-dois/.
+         Nenhum vídeo começa automaticamente.
+         ========================================================== -->
+    <section class="section videos-section" id="videos" aria-labelledby="videos-title">
+      <div class="wrap">
+        <div class="panel-head reveal">
+          <div>
+            <p class="eyebrow"><span class="num">11</span> Vídeos</p>
+            <h2 id="videos-title">Vídeos da nossa história</h2>
+          </div>
+          <p class="panel-note">
+            Cada vídeo toca só quando você aperta o play. Nada de som automático.
+          </p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Categorias de vídeos">
+          <button class="tab" type="button" role="tab" id="tab-videos-samela" aria-controls="painel-videos-samela" aria-selected="true" data-group="videos" data-key="samela">
+            Samela <span class="count" data-count="videos-samela">0</span>
+          </button>
+          <button class="tab" type="button" role="tab" id="tab-videos-gabriel" aria-controls="painel-videos-gabriel" aria-selected="false" tabindex="-1" data-group="videos" data-key="gabriel">
+            Gabriel <span class="count" data-count="videos-gabriel">0</span>
+          </button>
+          <button class="tab" type="button" role="tab" id="tab-videos-zueira" aria-controls="painel-videos-zueira" aria-selected="false" tabindex="-1" data-group="videos" data-key="zueira">
+            Zueira <span class="count" data-count="videos-zueira">0</span>
+          </button>
+          <button class="tab" type="button" role="tab" id="tab-videos-os-dois" aria-controls="painel-videos-os-dois" aria-selected="false" tabindex="-1" data-group="videos" data-key="os-dois">
+            Os dois <span class="count" data-count="videos-os-dois">0</span>
+          </button>
+        </div>
+
+        <div class="panel" role="tabpanel" id="painel-videos-samela" aria-labelledby="tab-videos-samela" tabindex="0" data-panel="videos" data-key="samela">
+          <div class="video-grid" data-videos="samela"></div>
+          <div data-empty-for="samela" hidden></div>
+        </div>
+
+        <div class="panel" role="tabpanel" id="painel-videos-gabriel" aria-labelledby="tab-videos-gabriel" tabindex="0" data-panel="videos" data-key="gabriel" hidden>
+          <div class="video-grid" data-videos="gabriel"></div>
+          <div data-empty-for="gabriel" hidden></div>
+        </div>
+
+        <div class="panel" role="tabpanel" id="painel-videos-zueira" aria-labelledby="tab-videos-zueira" tabindex="0" data-panel="videos" data-key="zueira" hidden>
+          <div class="video-grid" data-videos="zueira"></div>
+          <div data-empty-for="zueira" hidden></div>
+        </div>
+
+        <div class="panel" role="tabpanel" id="painel-videos-os-dois" aria-labelledby="tab-videos-os-dois" tabindex="0" data-panel="videos" data-key="os-dois" hidden>
+          <div class="video-grid" data-videos="os-dois"></div>
+          <div data-empty-for="os-dois" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         ENCERRAMENTO
+         ========================================================== -->
+    <section class="section" id="ate-logo" aria-labelledby="fim-title">
+      <div class="wrap">
+        <p class="eyebrow reveal"><span class="num">12</span> Até logo</p>
+        <h2 id="fim-title" class="reveal">O álbum não termina aqui — <em>ele continua.</em></h2>
+        <p class="lead reveal">
+          Cada foto, print ou vídeo novo é um capítulo a mais. E a nossa história
+          ainda tem muitas páginas em branco.
+        </p>
+        <div class="hero-actions reveal">
+          <a class="btn" href="index.html">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true" focusable="false">
+              <path d="M19 12H5M11 18l-6-6 6-6"></path>
+            </svg>
+            Voltar ao álbum
+          </a>
+        </div>
+
+        <details class="how-to">
+          <summary>Como adicionar novas fotos, prints e vídeos</summary>
+          <div class="how-to-body">
+            <p>
+              Coloque as imagens nas pastas <code>fotos/antes-da-separacao/</code>,
+              <code>fotos/depois-da-separacao/</code> ou <code>fotos/conversas/</code>.
+              Os vídeos vão em <code>videos/samela/</code>, <code>videos/gabriel/</code>,
+              <code>videos/zueira/</code> ou <code>videos/os-dois/</code>.
+            </p>
+            <p>
+              Depois, basta declarar cada arquivo nas listas <code>FOTOS</code>,
+              <code>PRINTS</code> e <code>VIDEOS</code> no final deste arquivo.
+              Nenhuma categoria é decidida automaticamente: cada arquivo é registrado
+              na categoria informada.
+            </p>
+          </div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-mark">Samela &amp; Gabriel</p>
+      <p>Um álbum de memórias · feito com carinho</p>
+      <p><a href="index.html">Voltar ao álbum principal</a></p>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" id="to-top" aria-label="Voltar ao início da página">
+    <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true" focusable="false">
+      <path d="M12 19V5M6 11l6-6 6 6"></path>
+    </svg>
+  </button>
+
+  <!-- ============================================================
+       VISUALIZADOR DE IMAGEM
+       ============================================================ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualização da fotografia" hidden>
+    <div class="lb-top">
+      <p class="lb-count" id="lb-count" aria-live="polite"></p>
+      <button class="lb-close" type="button" id="lb-close" aria-label="Fechar visualização">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true" focusable="false">
+          <path d="M6 6l12 12M18 6L6 18"></path>
+        </svg>
+      </button>
+    </div>
+
+    <div class="lb-stage" id="lb-stage">
+      <button class="lb-prev" type="button" id="lb-prev" aria-label="Fotografia anterior">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true" focusable="false">
+          <path d="M19 12H5M11 18l-6-6 6-6"></path>
+        </svg>
+      </button>
+
+      <figure class="lb-figure">
+        <img class="lb-img" id="lb-img" alt="">
+        <figcaption class="lb-caption" id="lb-caption"></figcaption>
+      </figure>
+
+      <button class="lb-next" type="button" id="lb-next" aria-label="Próxima fotografia">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true" focusable="false">
+          <path d="M5 12h14M13 6l6 6-6 6"></path>
+        </svg>
+      </button>
+    </div>
+
+    <p class="lb-hint">Use as setas do teclado · ESC para fechar</p>
+  </div>
+
+  <script>
+    (() => {
+      "use strict";
+
+      const $ = (selector, context = document) => context.querySelector(selector);
+      const $$ = (selector, context = document) => Array.from(context.querySelectorAll(selector));
+
+      /* ==========================================================
+         LISTAS DE ARQUIVOS
+         ----------------------------------------------------------
+         Para adicionar um arquivo:
+         1. Copie o arquivo para a pasta da categoria (sem renomear).
+         2. Copie um bloco abaixo, descomente e ajuste os dados.
+
+         As listas começam vazias de propósito: nenhum arquivo é
+         inventado e nenhuma categoria é adivinhada.
+
+         FOTOS — campos: src, alt, legenda, data (opcional),
+                 proporcao (ex.: "4 / 3", "3 / 4", "1 / 1").
+         PRINTS — campos: src, alt, legenda, data (opcional).
+         VIDEOS — campos: src, titulo, legenda (opcional),
+                  poster (opcional), proporcao (opcional).
+         ========================================================== */
+      const FOTOS = {
+        antes: [
+          // {
+          //   src: "fotos/antes-da-separacao/NOME.jpg",
+          //   alt: "Descrição objetiva da fotografia.",
+          //   legenda: "Uma legenda curta.",
+          //   data: "",
+          //   proporcao: "4 / 3"
+          // }
+        ],
+        depois: [
+          // {
+          //   src: "fotos/depois-da-separacao/NOME.jpg",
+          //   alt: "Descrição objetiva da fotografia.",
+          //   legenda: "Uma legenda curta.",
+          //   data: "",
+          //   proporcao: "4 / 3"
+          // }
+        ]
+      };
+
+      const PRINTS = [
+        // {
+        //   src: "fotos/conversas/NOME.jpg",
+        //   alt: "Print de uma conversa entre Samela e Gabriel.",
+        //   legenda: "A conversa que ficou.",
+        //   data: ""
+        // }
+      ];
+
+      const VIDEOS = {
+        samela: [
+          // {
+          //   src: "videos/samela/NOME.mp4",
+          //   titulo: "Título do vídeo",
+          //   legenda: "Contexto curto do vídeo.",
+          //   poster: "",
+          //   proporcao: "16 / 9"
+          // }
+        ],
+        gabriel: [],
+        zueira: [],
+        "os-dois": []
+      };
+
+      const LABELS = {
+        antes: "Antes da separação escolar",
+        depois: "Depois da separação escolar",
+        prints: "Prints de conversa",
+        samela: "Samela",
+        gabriel: "Gabriel",
+        zueira: "Zueira",
+        "os-dois": "Os dois"
+      };
+
+      const EMPTY_DIR = {
+        antes: "fotos/antes-da-separacao/",
+        depois: "fotos/depois-da-separacao/",
+        prints: "fotos/conversas/",
+        samela: "videos/samela/",
+        gabriel: "videos/gabriel/",
+        zueira: "videos/zueira/",
+        "os-dois": "videos/os-dois/"
+      };
+
+      /* ==========================================================
+         GALERIAS DE FOTOGRAFIA
+         ========================================================== */
+      const galleries = {
+        antes: FOTOS.antes,
+        depois: FOTOS.depois,
+        prints: PRINTS
+      };
+
+      const escapeHTML = (value) =>
+        String(value ?? "").replace(/[&<>"']/g, (char) => ({
+          "&": "&amp;",
+          "<": "&lt;",
+          ">": "&gt;",
+          '"': "&quot;",
+          "'": "&#39;"
+        }[char]));
+
+      const EMPTY_TEXT = {
+        antes: "Quando a primeira fotografia de antes da separação chegar, ela vai aparecer aqui.",
+        depois: "Quando a primeira fotografia de depois da separação chegar, ela vai aparecer aqui.",
+        prints: "Quando o primeiro print de conversa chegar, ele vai aparecer aqui.",
+        samela: "Quando o primeiro vídeo da Samela chegar, ele vai aparecer aqui.",
+        gabriel: "Quando o primeiro vídeo do Gabriel chegar, ele vai aparecer aqui.",
+        zueira: "Quando o primeiro vídeo de zueira chegar, ele vai aparecer aqui.",
+        "os-dois": "Quando o primeiro vídeo dos dois juntos chegar, ele vai aparecer aqui."
+      };
+
+      const buildEmptyState = (key) => {
+        const box = document.createElement("div");
+        box.className = "empty";
+
+        const mark = document.createElement("span");
+        mark.className = "empty-mark";
+        mark.setAttribute("aria-hidden", "true");
+        mark.textContent = "“";
+
+        const title = document.createElement("p");
+        title.className = "empty-title";
+        title.textContent = `Ainda não há registros em ${LABELS[key]}.`;
+
+        const text = document.createElement("p");
+        text.className = "empty-text";
+        text.textContent = EMPTY_TEXT[key] || "Quando a primeira lembrança chegar, ela vai aparecer aqui.";
+
+        const path = document.createElement("code");
+        path.className = "empty-path";
+        path.textContent = EMPTY_DIR[key];
+
+        box.append(mark, title, text, path);
+        return box;
+      };
+
+      const renderGallery = (key, container, items) => {
+        const slot = $(`[data-empty-for="${key}"]`);
+
+        container.innerHTML = "";
+        if (slot) {
+          slot.innerHTML = "";
+          slot.hidden = true;
+        }
+
+        if (!items.length) {
+          container.hidden = true;
+          if (slot) {
+            slot.appendChild(buildEmptyState(key));
+            slot.hidden = false;
+          }
+          return;
+        }
+
+        container.hidden = false;
+
+        items.forEach((item, index) => {
+          const figure = document.createElement("figure");
+          figure.className = "g-item reveal";
+          figure.style.setProperty("--delay", `${Math.min(index * 40, 320)}ms`);
+
+          const button = document.createElement("button");
+          button.type = "button";
+          button.className = "g-btn";
+          button.dataset.gallery = key;
+          button.dataset.index = String(index);
+          button.setAttribute("aria-label", `Ampliar: ${item.legenda || item.alt || "fotografia"}`);
+
+          const img = document.createElement("img");
+          img.src = item.src;
+          img.alt = item.alt || "";
+          img.loading = "lazy";
+          img.decoding = "async";
+          img.style.aspectRatio = item.proporcao || "4 / 3";
+          img.style.objectFit = "cover";
+
+          const cap = document.createElement("figcaption");
+          cap.className = "g-cap";
+          cap.innerHTML = `${escapeHTML(item.legenda || "")}${item.data ? `<span class="date">${escapeHTML(item.data)}</span>` : ""}`;
+
+          button.appendChild(img);
+          figure.append(button, cap);
+          container.appendChild(figure);
+        });
+      };
+
+      Object.entries(galleries).forEach(([key, items]) => {
+        const container = key === "prints"
+          ? $("#gallery-prints")
+          : $(`[data-gallery="${key}"]`);
+
+        if (container) renderGallery(key, container, items);
+      });
+
+      /* ==========================================================
+         CONTADORES DAS ABAS
+         ========================================================== */
+      $$("[data-count]").forEach((counter) => {
+        const name = counter.dataset.count; // "fotos-antes" | "videos-samela" ...
+        const [group, key] = name.split("-").reduce((acc, part) => {
+          if (part === "fotos" || part === "videos") return [part, ""];
+          return [acc[0], acc[1] ? `${acc[1]}-${part}` : part];
+        }, ["", ""]);
+
+        let total = 0;
+        if (group === "fotos") total = (FOTOS[key] || []).length;
+        if (group === "videos") total = (VIDEOS[key] || []).length;
+        counter.textContent = String(total);
+      });
+
+      /* ==========================================================
+         GALERIA DE VÍDEOS
+         ========================================================== */
+      const videoType = (src) => {
+        const extension = String(src).split(".").pop().toLowerCase();
+        return {
+          mp4: "video/mp4",
+          m4v: "video/mp4",
+          webm: "video/webm",
+          ogv: "video/ogg",
+          ogg: "video/ogg",
+          mov: "video/quicktime"
+        }[extension] || "video/mp4";
+      };
+
+      const renderVideos = (key, container, items) => {
+        const slot = $(`[data-empty-for="${key}"]`);
+
+        container.innerHTML = "";
+        if (slot) {
+          slot.innerHTML = "";
+          slot.hidden = true;
+        }
+
+        if (!items.length) {
+          container.hidden = true;
+          if (slot) {
+            slot.appendChild(buildEmptyState(key));
+            slot.hidden = false;
+          }
+          return;
+        }
+
+        container.hidden = false;
+
+        items.forEach((item, index) => {
+          const card = document.createElement("figure");
+          card.className = "video-card reveal";
+          card.style.setProperty("--delay", `${Math.min(index * 40, 320)}ms`);
+
+          const frame = document.createElement("div");
+          frame.className = "video-frame";
+          frame.style.setProperty("--ratio", item.proporcao || "16 / 9");
+
+          const video = document.createElement("video");
+          video.controls = true;
+          video.preload = "metadata";
+          video.playsInline = true;
+          if (item.poster) video.poster = item.poster;
+
+          const source = document.createElement("source");
+          source.src = item.src;
+          source.type = videoType(item.src);
+          video.appendChild(source);
+
+          frame.appendChild(video);
+
+          const title = document.createElement("figcaption");
+          title.className = "video-title";
+          title.textContent = item.titulo || "Vídeo";
+
+          card.append(frame, title);
+
+          if (item.legenda) {
+            const cap = document.createElement("p");
+            cap.className = "video-cap";
+            cap.textContent = item.legenda;
+            card.appendChild(cap);
+          }
+
+          container.appendChild(card);
+        });
+      };
+
+      Object.entries(VIDEOS).forEach(([key, items]) => {
+        const container = $(`[data-videos="${key}"]`);
+        if (container) renderVideos(key, container, items);
+      });
+
+      /* ==========================================================
+         ABAS ACESSÍVEIS
+         ========================================================== */
+      const setupTabs = (group) => {
+        const tabs = $$(`.tab[data-group="${group}"]`);
+        const panels = $$(`.panel[data-panel="${group}"]`);
+        if (!tabs.length) return;
+
+        const activate = (key) => {
+          tabs.forEach((tab) => {
+            const active = tab.dataset.key === key;
+            tab.setAttribute("aria-selected", String(active));
+            tab.tabIndex = active ? 0 : -1;
+          });
+
+          panels.forEach((panel) => {
+            panel.hidden = panel.dataset.key !== key;
+          });
+        };
+
+        tabs.forEach((tab, index) => {
+          tab.addEventListener("click", () => activate(tab.dataset.key));
+
+          tab.addEventListener("keydown", (event) => {
+            if (!["ArrowRight", "ArrowLeft", "Home", "End"].includes(event.key)) return;
+            event.preventDefault();
+
+            let next = index;
+            if (event.key === "ArrowRight") next = (index + 1) % tabs.length;
+            if (event.key === "ArrowLeft") next = (index - 1 + tabs.length) % tabs.length;
+            if (event.key === "Home") next = 0;
+            if (event.key === "End") next = tabs.length - 1;
+
+            tabs[next].focus();
+            activate(tabs[next].dataset.key);
+          });
+        });
+      };
+
+      setupTabs("fotos");
+      setupTabs("videos");
+
+      /* ==========================================================
+         VISUALIZADOR DE IMAGEM
+         ========================================================== */
+      const lightbox = $("#lightbox");
+      const lbImg = $("#lb-img");
+      const lbCaption = $("#lb-caption");
+      const lbCount = $("#lb-count");
+      const lbClose = $("#lb-close");
+      const lbPrev = $("#lb-prev");
+      const lbNext = $("#lb-next");
+
+      let currentGallery = [];
+      let currentIndex = 0;
+      let lastFocused = null;
+
+      const showImage = (index) => {
+        const item = currentGallery[index];
+        if (!item) return;
+
+        currentIndex = index;
+        lbImg.src = item.src;
+        lbImg.alt = item.alt || "";
+        lbCaption.innerHTML = `${escapeHTML(item.legenda || "")}${item.data ? `<span class="lb-date">${escapeHTML(item.data)}</span>` : ""}`;
+        lbCount.textContent = `${index + 1} / ${currentGallery.length}`;
+
+        const single = currentGallery.length < 2;
+        lbPrev.hidden = single;
+        lbNext.hidden = single;
+      };
+
+      const openLightbox = (key, index, trigger) => {
+        const items = galleries[key] || [];
+        if (!items.length) return;
+
+        currentGallery = items;
+        lastFocused = trigger || document.activeElement;
+        lightbox.hidden = false;
+        document.body.classList.add("is-locked");
+        showImage(index);
+        requestAnimationFrame(() => lightbox.classList.add("is-open"));
+        lbClose.focus();
+      };
+
+      const closeLightbox = () => {
+        lightbox.classList.remove("is-open");
+        document.body.classList.remove("is-locked");
+        lbImg.removeAttribute("src");
+
+        window.setTimeout(() => {
+          lightbox.hidden = true;
+        }, 220);
+
+        if (lastFocused && typeof lastFocused.focus === "function") {
+          lastFocused.focus();
+        }
+      };
+
+      document.addEventListener("click", (event) => {
+        const trigger = event.target.closest(".g-btn");
+        if (!trigger) return;
+        openLightbox(trigger.dataset.gallery, Number(trigger.dataset.index), trigger);
+      });
+
+      lbClose.addEventListener("click", closeLightbox);
+      lbPrev.addEventListener("click", () => showImage((currentIndex - 1 + currentGallery.length) % currentGallery.length));
+      lbNext.addEventListener("click", () => showImage((currentIndex + 1) % currentGallery.length));
+
+      lightbox.addEventListener("click", (event) => {
+        if (event.target === lightbox || event.target.id === "lb-stage") closeLightbox();
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (lightbox.hidden) return;
+
+        if (event.key === "Escape") {
+          closeLightbox();
+          return;
+        }
+
+        if (currentGallery.length < 2) return;
+
+        if (event.key === "ArrowRight") {
+          event.preventDefault();
+          showImage((currentIndex + 1) % currentGallery.length);
+        }
+
+        if (event.key === "ArrowLeft") {
+          event.preventDefault();
+          showImage((currentIndex - 1 + currentGallery.length) % currentGallery.length);
+        }
+      });
+
+      /* ==========================================================
+         CABEÇALHO, PROGRESSO E VOLTAR AO TOPO
+         ========================================================== */
+      const header = $("#site-header");
+      const progress = $("#progress");
+      const toTop = $("#to-top");
+
+      const onScroll = () => {
+        const top = window.scrollY || document.documentElement.scrollTop;
+        const height = document.documentElement.scrollHeight - window.innerHeight;
+        const ratio = height > 0 ? Math.min(top / height, 1) : 0;
+
+        if (progress) progress.style.transform = `scaleX(${ratio})`;
+        if (header) header.classList.toggle("is-scrolled", top > 24);
+        if (toTop) toTop.classList.toggle("is-visible", top > 600);
+      };
+
+      window.addEventListener("scroll", onScroll, { passive: true });
+      onScroll();
+
+      if (toTop) {
+        toTop.addEventListener("click", () => {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+
+      /* ==========================================================
+         ANIMAÇÕES DE ENTRADA
+         ========================================================== */
+      const revealElements = $$(".reveal");
+
+      if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          });
+        }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+
+        revealElements.forEach((element) => observer.observe(element));
+      } else {
+        revealElements.forEach((element) => element.classList.add("is-visible"));
+      }
+    })();
+  </script>
+</body>
+</html>

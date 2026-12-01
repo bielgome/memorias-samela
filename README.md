@@ -23,8 +23,12 @@ As fotografias são carregadas da pasta `fotos` por caminhos relativos. Mantenha
 ```text
 memorias-samela/
 ├── index.html
+├── capitulos.html
 ├── README.md
-└── fotos/
+├── CLAUDE.md
+├── REGISTRO-DO-ALBUM.md
+├── HISTORICO-DE-VERSOES.md
+├── fotos/
     ├── FOTO -DE-ENTRADA.jpg
     ├── IMG-20251222-WA0041.jpg
     ├── 1795997482447.jpg
@@ -42,8 +46,14 @@ memorias-samela/
     ├── 1795997483118.jpg
     ├── 1795997483147.jpg
     ├── 1795997483182.jpg
-    └── 1795997483201.jpg
+    ├── 1795997483201.jpg
+    ├── antes-da-separacao/      (novas fotos)
+    ├── depois-da-separacao/     (novas fotos)
+    └── conversas/               (novos prints)
 ```
+
+Os vídeos ficam em `videos/samela/`, `videos/gabriel/`, `videos/zueira/` e
+`videos/os-dois/`. Nenhuma dessas pastas tem arquivos ainda.
 
 Os nomes e as extensões originais das fotografias foram preservados. Não há imagens externas no site.
 
@@ -109,6 +119,65 @@ Edite o `src` da imagem dentro da seção `<!-- ENCERRAMENTO -->` ou substitua o
 ### Dicas de tamanho
 
 As fotografias originais são grandes (algumas com mais de 3 MB). O site usa `loading="lazy"` nas imagens abaixo da dobra, mas, para uma experiência mais leve no celular, você pode criar versões otimizadas das fotos e atualizar os caminhos na lista `FOTOS`. Se fizer isso, guarde as versões otimizadas em uma subpasta, por exemplo `fotos/otimizadas/`, e mantenha os originais intactos.
+
+---
+
+## Novos capítulos (`capitulos.html`)
+
+A página `capitulos.html` é o espaço das lembranças que continuam chegando. Ela é
+ligada ao álbum principal pelo menu, pela galeria, pelo encerramento e pelo rodapé.
+
+Ela tem três áreas:
+
+| Área | O que guarda | Pasta |
+| --- | --- | --- |
+| Novas fotografias | fotos de antes e de depois da separação escolar | `fotos/antes-da-separacao/` e `fotos/depois-da-separacao/` |
+| Entre mensagens e lembranças | prints de conversa | `fotos/conversas/` |
+| Vídeos da nossa história | Samela, Gabriel, Zueira e Os dois | `videos/samela/`, `videos/gabriel/`, `videos/zueira/`, `videos/os-dois/` |
+
+### Como adicionar um arquivo
+
+1. Copie o arquivo para a pasta da categoria, **sem renomear**.
+2. Abra `capitulos.html` e localize as listas `FOTOS`, `PRINTS` e `VIDEOS` no final do
+   arquivo, dentro do bloco de JavaScript.
+3. Descomente e ajuste um bloco:
+
+```javascript
+// FOTOS
+{
+  src: "fotos/depois-da-separacao/NOME.jpg",
+  alt: "Descrição objetiva da fotografia.",
+  legenda: "Uma legenda curta.",
+  data: "",
+  proporcao: "4 / 3"
+}
+
+// PRINTS
+{
+  src: "fotos/conversas/NOME.jpg",
+  alt: "Print de uma conversa entre Samela e Gabriel.",
+  legenda: "A conversa que ficou.",
+  data: ""
+}
+
+// VIDEOS
+{
+  src: "videos/zueira/NOME.mp4",
+  titulo: "Título do vídeo",
+  legenda: "Contexto curto.",
+  proporcao: "16 / 9"
+}
+```
+
+Os contadores das abas são atualizados automaticamente. Categorias sem arquivos mostram
+um estado vazio com o caminho da pasta correspondente.
+
+### Vídeos
+
+- Formato recomendado: **MP4 com H.264**.
+- O player usa controles nativos, com `preload="metadata"`.
+- Nenhum vídeo toca automaticamente e nenhum áudio começa sozinho.
+- Para vídeos gravados na vertical, use `proporcao: "9 / 16"` no bloco do vídeo.
 
 ---
 
@@ -204,35 +273,34 @@ Não há fontes externas: o site usa fontes do sistema para funcionar offline.
 
 ## Publicação no GitHub
 
-O projeto foi preparado para ser publicado em um **repositório privado**, porque contém fotografias pessoais.
+O repositório se chama **`memorias-samela`**, pertence à conta `bielgome` e é **público**.
 
-### Se o GitHub CLI já estiver autenticado
+- Repositório: <https://github.com/bielgome/memorias-samela>
+- GitHub Pages: <https://bielgome.github.io/memorias-samela/>
+
+O site é publicado a partir da branch `main`, na raiz do repositório.
+
+### Publicar uma atualização
 
 ```bash
-cd memorias-samela
-git init
 git add .
-git commit -m "Initial commit: Samela friendship memories website"
-gh repo create memorias-samela --private --source=. --remote=origin --push
+git commit -m "feat: descreve a alteração"
+git push
 ```
 
-### Se ainda não estiver autenticado
+O GitHub Pages reconstrói o site automaticamente depois do push.
+
+### Verificar a configuração
 
 ```bash
-gh auth login
+gh repo view bielgome/memorias-samela --json name,url,visibility
+gh api repos/bielgome/memorias-samela/pages
 ```
 
-Depois, repita os comandos acima.
-
-### Verificar se o repositório é privado
-
-```bash
-gh repo view --json name,url,isPrivate
-```
-
-O campo `isPrivate` deve retornar `true`.
-
-> **Privacidade:** este álbum contém fotos e textos pessoais. Mantenha o repositório privado. Não torne o projeto público sem autorização das pessoas nas fotografias.
+> **Privacidade:** o repositório é público, então qualquer pessoa pode abrir as fotos,
+> os prints e os vídeos publicados. Antes de enviar qualquer material novo, confira se
+> ele não expõe telefones, endereços, conversas privadas, dados escolares ou
+> informações de terceiros.
 
 ---
 
